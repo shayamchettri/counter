@@ -1,0 +1,95 @@
+/* =====================
+   RESET & BASE
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =====================
+   APP CONTAINER
+===================== */
+.app {
+  background: #ffffff;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.app h1 {
+  margin-bottom: 1.5rem;
+  color: #111827;
+}
+
+/* =====================
+   COUNTER
+===================== */
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.counter-value {
+  font-size: 1.75rem;
+  font-weight: 600;
+  min-width: 3rem;
+  color: #1f2937;
+  transition: transform 0.15s ease;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.button {
+  width: 200px;
+  height: 200px;
+  border: none;
+  border-radius: 8px;
+  background-color: #17841e;
+  color: #ffffff;
+  font-size: 10;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.button_decrement {
+    background-color: #e11d48;
+}
+
+.button:hover:not(:disabled) {
+  background-color: #d6d92f;
+  transform: scale(1.05);
+}
+
+.button:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.button:disabled {
+  background-color: #c7c7c7;
+  cursor: not-allowed;
+}
+
+/* =====================
+   ACCESSIBILITY
+===================== */
+.button:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 2px;
+}
